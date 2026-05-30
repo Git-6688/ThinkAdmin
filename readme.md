@@ -33,8 +33,8 @@
 ## 在线演示
 
 - **演示地址**: [https://v6.thinkadmin.top](https://v6.thinkadmin.top)
-- **默认账号**: admin
-- **默认密码**: admin
+- **默认账号**: admin168
+- **默认密码**: admin168
 
 ## 特性
 
@@ -124,7 +124,7 @@ php think run --host 127.0.0.1
 
 1. **登录后台管理**
    - 访问 `http://127.0.0.1:8000/admin`
-   - 使用默认账号 `admin` / `admin` 登录
+   - 使用默认账号 `admin168` / `admin168` 登录
 
 2. **修改默认密码**
    - 进入"系统管理" → "用户管理"
